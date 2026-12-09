@@ -23,7 +23,7 @@ In this recipe, you will build an offline-first looping workout video screen in 
 - **`expo-video`** (`useVideoPlayer`, `VideoView`) for muted, seamless looping playback
 - **`expo-file-system`** (`Paths.cache`, `Directory`, `File.downloadFileAsync`) to cache MP4 clips to device storage after the first view and prefetch upcoming exercises
 - **`@movekit-dev/muscle-map`** (`react-native-svg`) for an interactive anatomical muscle picker aligned with 16 canonical muscle groups
-- **`movekit`** keyless public catalog metadata (CC BY 4.0, 697 exercises, no API key required for development and evaluation)
+- **`movekit`** keyless public catalog metadata (CC BY 4.0, hundreds of exercises from the live catalog at `movekit.com/catalog.json`, no API key required for development and evaluation)
 
 :::note
 Public preview MP4 URLs from `https://movekit.com/catalog.json` are watermarked looping evaluation clips intended for development and staging. In production, point `getOrCacheExerciseVideo` at your own licensed media bucket or CDN.
